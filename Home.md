@@ -9,5 +9,5 @@ Only a few off-the shelf technological components are needed, whereas the box an
 
 Obviously the design is not "approved" in any sense, nor it pretends to be a "medical device". It is intended to be used as the basis for improvements on the design and to be used under medical control and responsibility in all those cases in which a better designed product would not be available.
 
-A parametric design of the ventilator is shared, where all the parameters describing it can be changed, including the exact dimensions of the Ambu bag used and the thickness of the sheet material used.
+A parametric design of the ventilator is shared under [[Construction Plans and Params]], where all the parameters describing it can be changed, including the exact dimensions of the Ambu bag used and the thickness of the sheet material used.
 
