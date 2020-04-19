@@ -1,4 +1,3 @@
-# BoM
 # Bill of Materials
 
 The link shows an example of the material used. We assume that Ambu bag and respiratory pipe are supplied by the hospital so that they are compatible. Mine were not (but it's what I could find on ebay) so that I had to hack a way to connect them.
