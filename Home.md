@@ -5,7 +5,7 @@ I designed and built this simple ventilator when I was worried that one family m
 
 Fortunately at the end no-one caught COVID-19 at home, but I completed the prototype and a draft design anyways so that the project could be used in situations of extreme lack of resources. For this reason, the project does not involve any cool technology like 3D printing or laser cutting (even though my prototype box IS laser cut - actually the last laser cut at [my hackspace](https://london.hackspace.org) before it closed down for COVID).
 
-Only a few off-the shelf technological components are needed, whereas the box and most of the mechanism can be done out of any type of sheet material available (plastic, metal, wood). I am totally aware that some building materials are not indicated for a device like this, namely wood, but in emergency cases anything will do.
+Only a few [off-the shelf technological components](https://github.com/lionzan/ventilator/wiki/Bill-of-Materials) are needed, whereas the box and most of the mechanism can be made out of any type of sheet material available (plastic, metal, wood). I am totally aware that some building materials are not indicated for a device like this, namely wood, but in emergency cases anything will do.
 
 I am also aware that in situations of extreme lack of resources it might be very difficult to find the few tech components that were used in the project. To this objection:
 1. the components might be sent from wherever in the world for local assembly. The risk of components being stolen on the way is relatively low due to their low cost. Much lower than the risk of a complete ventilator being stolen if sent from abroad. Plus, the volume of the parts is much smaller than that of a complete machine.
@@ -16,7 +16,7 @@ Obviously the design is not "approved" in any sense, nor it pretends to be a "me
 A parametric design of the ventilator is shared under [[Construction Plans and Parameters]], where all the parameters describing it can be changed, including the exact dimensions of the Ambu bag used and the thickness of the sheet material used, which are the critical parameters to design a ventilator that "fits" the bags.
 
 ### Why I am sharing this
-There are many other designs out there, and certainly this is not particularly good in some aspects. I have been debated wether publishing this or not, till this afternoon when I heard a quote by artist Paul Klein who said something along the lines of 
+There are many other designs out there, and certainly this is not particularly good in several aspects. I have been debated wether publishing this or not, till this afternoon when I heard a quote by artist Paul Klein who said something along the lines of 
 
 _"**If you made something that has some value you have the moral obligation to share it with the world.**"_
 
