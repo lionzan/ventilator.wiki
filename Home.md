@@ -16,5 +16,9 @@ Obviously the design is not "approved" in any sense, nor it pretends to be a "me
 A parametric design of the ventilator is shared under [[Construction Plans and Parameters]], where all the parameters describing it can be changed, including the exact dimensions of the Ambu bag used and the thickness of the sheet material used, which are the critical parameters to design a ventilator that "fits" the bags.
 
 ### Why I am sharing this
-There are many other designs out there, and certainly this is not particularly good in some aspects. I have been debated wether publishing this or not, till this afternoon when I heard a quote by artist Paul Klein who said something on the lines of "If you made something that has some value you have the moral obligation to share it with the world." This quote pushed me to act and create this repository, hoping that it will be taken up by other hackers willing to collaborate in developing it further and possibly benefit some patients in the end.
+There are many other designs out there, and certainly this is not particularly good in some aspects. I have been debated wether publishing this or not, till this afternoon when I heard a quote by artist Paul Klein who said something along the lines of 
+
+_"**If you made something that has some value you have the moral obligation to share it with the world.**"_
+
+This quote pushed me to act and create this repository, hoping that it will be taken up by other hackers willing to collaborate in developing it further and possibly benefit some patients in the end.
 
